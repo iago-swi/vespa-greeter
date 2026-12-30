@@ -1,0 +1,31 @@
+assets : la matière première de Vespa Greeter
+=============================================
+
+Rien de ce dossier n'est chargé par le jeu : le produit n'utilise que des
+copies réduites, rangées avec lui. Rien n'est publié sur GitHub non plus, sauf cette notice.
+
+Deux sous-dossiers, selon qui a fait le fichier :
+
+input/        Ce que vous fournissez. Les fichiers y restent tels que vous
+              les avez donnés : ils ne sont ni modifiés ni renommés.
+
+  images/       Photos, logos et dessins que vous apportez.
+  data/         Fichiers CSV, listes et tableaux.
+  documents/    Briefs, consignes données aux IA, documents de référence.
+
+generated/    Ce qui sort d'un outil (Higgsfield, Nano Banana, Blender…), même
+              si c'est vous qui l'avez lancé. Ce sont les originaux en pleine
+              définition.
+
+  images/       Images générées.
+  videos/       Vidéos générées.
+  audio/        Sons générés.
+  SOURCES.md    Pour chaque fichier : l'outil, la date, ce que c'est et où
+                il sert.
+
+Les sous-dossiers sont créés quand le premier fichier arrive.
+
+État au 30.12.2026
+------------------
+
+Les deux dossiers sont vides pour l'instant.

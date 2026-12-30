@@ -34,3 +34,9 @@ venv/
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# Raw material: assets/input (what the owner supplies) and assets/generated
+# (full-size originals from image, video and sound tools). It stays on the
+# owner's computer; only the folder's notice is published. See APP_STRUCTURE.md.
+/assets/*
+!/assets/LISEZ-MOI.txt
